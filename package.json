@@ -1,0 +1,33 @@
+{
+  "name": "secure-messenger-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build": "tsc -b && node scripts/esbuild.js",
+    "start": "npm run build && electron ./dist/main/main.js",
+    "dev": "npm run build && electron ./dist/main/main.js",
+    "lint": "echo \"no linter configured\""
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "@types/react-window": "^2.0.0",
+    "@types/ws": "^8.5.10",
+    "electron-rebuild": "^3.2.9",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.3.0",
+    "better-sqlite3": "^11.8.1",
+    "electron": "^33.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.1.2",
+    "react-window": "^1.8.10",
+    "ws": "^8.18.0"
+  }
+}
